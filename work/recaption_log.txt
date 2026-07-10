@@ -1,0 +1,458 @@
+
+📝 Captioning 222 clips via OpenRouter (openai/gpt-4o-mini)
+
+  ✓ [1/222] 001_pexels_19551102.mp4
+      "The camera captures a rainy street scene with pedestrians and a cyclist moving along the sidewalk."
+  ✓ [2/222] 002_pexels_13633622.mp4
+      "The camera captures a quiet urban street at night with minimal pedestrian activity."
+  ✓ [3/222] 002_pexels_31741796.mp4
+      "A busy crowd of people moving rapidly through an entrance area."
+  ✓ [4/222] 001_pexels_7224870.mp4
+      "A woman walks confidently down a city street while sipping from a coffee cup."
+  ✓ [5/222] 001_pexels_28950301.mp4
+      "The camera captures a close-up view of blooming white flowers on a branch with soft background bokeh."
+  ✓ [6/222] 001_pexels_7325946.mp4
+      "Two people walk through a narrow alleyway lined with red brick walls."
+  ✓ [7/222] 002_pexels_19329334.mp4
+      "The camera captures pedestrians walking along a cobblestone street, with long shadows cast by the evening sun."
+  ✓ [8/222] 003_pexels_10085002.mp4
+      "The camera captures a serene night scene of a park with a winding path and illuminated buildings in the background."
+  ✓ [9/222] 002_pexels_5108693.mp4
+      "A person walks with an umbrella in the rain near a flowering tree and a parked bicycle."
+  ✓ [10/222] 003_pexels_33567764.mp4
+      "A group of people walks down a tree-lined alley on a sunny day."
+  ✓ [11/222] 003_pexels_31661620.mp4
+      "The camera captures a close-up view of blooming pink cherry blossoms against a clear blue sky."
+  ✓ [12/222] 002_pexels_9153871.mp4
+      "The camera captures a field of wildflowers illuminated by golden sunlight."
+  ✓ [13/222] 001_pexels_35867210.mp4
+      "The camera captures a nighttime urban scene with illuminated buildings and a parking lot."
+  ✓ [14/222] 003_pexels_9921125.mp4
+      "A busy urban street scene at night with pedestrians crossing and cars passing by."
+  ✓ [15/222] 004_pexels_4043412.mp4
+      "The camera captures a close-up view of white flowers on a tree branch, with slight changes in focus throughout the clip."
+  ✓ [16/222] 003_pexels_5977054.mp4
+      "A woman with red hair walks confidently down a modern city street while sipping coffee."
+  ✓ [17/222] 004_pexels_4480971.mp4
+      "A group of professionals walks and converses in an urban setting while holding coffee cups."
+  ✓ [18/222] 005_pexels_27583979.mp4
+      "The camera captures a rainy urban street scene with pedestrians and vehicles moving."
+  ✓ [19/222] 004_pexels_5220733.mp4
+      "A person holding an umbrella looks up at bright lights in a city at night."
+  ✓ [20/222] 004_pexels_5535724.mp4
+      "Two people are walking down a quiet street, seen from behind."
+  ✓ [21/222] 004_pexels_36722498.mp4
+      "The camera captures a panoramic view of a city skyline with buildings and rooftops under a cloudy sky."
+  ✓ [22/222] 005_pexels_4484027.mp4
+      "A woman is walking while checking her phone and sipping coffee."
+  ✓ [23/222] 005_pexels_29137989.mp4
+      "The camera captures a close-up view of pink flowers surrounded by green foliage, with slight variations in focus and depth of field."
+  ✓ [24/222] 006_pexels_20350798.mp4
+      "A rainy night scene showing cars passing by on a wet street with reflections from the lights."
+  ✓ [25/222] 005_pexels_5983716.mp4
+      "A couple is seen waking up in bed, gradually shifting their positions."
+  ✓ [26/222] 005_pexels_4698492.mp4
+      "The camera captures the shadows of people walking on a sunlit pavement."
+  ✓ [27/222] 006_pexels_34967941.mp4
+      "A woman walks along a city sidewalk while looking at her phone and holding a coffee cup."
+  ✓ [28/222] 006_pexels_25745165.mp4
+      "The camera captures blooming flowers with sunlight filtering through the branches."
+  ✓ [29/222] 006_pexels_35391903.mp4
+      "The camera captures a panoramic view of a cityscape with buildings and trees under a cloudy sky."
+  ✓ [30/222] 007_pexels_26655205.mp4
+      "The camera captures a serene landscape with a fence and trees, gradually revealing more of the field."
+  ✓ [31/222] 007_pexels_36511312.mp4
+      "The camera captures a busy intersection with vehicles and pedestrians moving through the scene."
+  ✓ [32/222] 007_pexels_34174063.mp4
+      "The camera captures a busy urban street with traffic and buildings during sunset."
+  ✓ [33/222] 008_pexels_5983667.mp4
+      "A man stretches his arms while sitting on a bed in a bright room."
+  ✓ [34/222] 008_pexels_16113715.mp4
+      "A close-up view of a bee interacting with blooming flowers in a sunny environment."
+  ✓ [35/222] 008_pexels_32161267.mp4
+      "A person walks along a wet street at night, holding an umbrella while cars pass by."
+  ✓ [36/222] 008_pexels_8164477.mp4
+      "A woman walks confidently along a city sidewalk while holding a coffee cup."
+  ✓ [37/222] 007_pexels_5331047.mp4
+      "A street scene at sunset with cars parked and a person walking with an umbrella."
+  ✓ [38/222] 009_pexels_25745157.mp4
+      "The camera captures a close-up view of blooming flowers with sunlight filtering through the petals."
+  ✓ [39/222] 009_pexels_32284502.mp4
+      "A bustling street scene at night with pedestrians walking under bright neon signs."
+  ✓ [40/222] 009_pexels_35351576.mp4
+      "The camera captures a quiet street scene at night with illuminated buildings and minimal traffic."
+  ✓ [41/222] 010_pexels_9334417.mp4
+      "Aerial view of a cityscape with buildings and mountains in the background during sunset."
+  ✓ [42/222] 009_pexels_853813.mp4
+      "A busy street scene with pedestrians crossing and vehicles passing by."
+  ✓ [43/222] 011_pexels_3371268.mp4
+      "The camera captures a busy transit area at night with people moving in and out."
+  ✓ [44/222] 010_pexels_36351835.mp4
+      "The camera captures a busy street scene with pedestrians crossing and trams passing by."
+  ✓ [45/222] 010_pexels_8114283.mp4
+      "The camera captures a close-up view of flowering branches swaying gently in the breeze."
+  ✓ [46/222] 010_pexels_5743582.mp4
+      "The camera captures a bustling urban scene at night with reflections on wet pavement."
+  ✓ [47/222] 011_pexels_5983670.mp4
+      "A woman transitions from a contemplative expression to a smile while lying in bed."
+  ✓ [48/222] 011_pexels_37864647.mp4
+      "The camera captures a tree with vibrant flowers swaying gently in the breeze."
+  ✓ [49/222] 011_pexels_6531750.mp4
+      "A woman in a black coat is seen walking and expressing emotions in a modern architectural setting."
+  ✓ [50/222] 012_pexels_31574258.mp4
+      "The camera captures a panoramic view of a city with a prominent hill and statue in the background."
+  ✓ [51/222] 012_pexels_20374480.mp4
+      "The camera captures a serene orchard scene with blooming trees and a field of flowers."
+  ✓ [52/222] 012_pexels_34722592.mp4
+      "A busy urban scene with people walking on a wet pavement illuminated by bright advertisements."
+  ✓ [53/222] 013_pexels_34432465.mp4
+      "An aerial view of a tree-lined street with minimal traffic."
+  ✓ [54/222] 013_pexels_29825344.mp4
+      "The camera captures a close-up of pink flowers with a blurred background, showcasing slight changes in focus and light."
+  ✓ [55/222] 014_pexels_32858394.mp4
+      "A rainy street scene with pedestrians and vehicles passing by under dim lighting."
+  ✓ [56/222] 013_pexels_34675417.mp4
+      "The camera captures a busy urban highway with vehicles moving steadily past tall buildings."
+  ✓ [57/222] 012_pexels_8141799.mp4
+      "A woman stands outside a modern building, sipping coffee while looking contemplative."
+  ✓ [58/222] 013_pexels_36147283.mp4
+      "A bustling street market scene with people walking under umbrellas on a rainy day."
+  ✓ [59/222] 014_pexels_12195015.mp4
+      "The camera captures a panoramic view of a city skyline at dusk, showcasing illuminated buildings and streets."
+  ✓ [60/222] 014_pexels_8296787.mp4
+      "The camera captures vibrant pink bougainvillea flowers swaying gently in the breeze."
+  ✓ [61/222] 015_pexels_18598197.mp4
+      "The camera captures a busy street scene at night with various vehicles moving in both directions."
+  ✓ [62/222] 015_pexels_11107880.mp4
+      "The camera captures a bustling city street at night with moving vehicles and illuminated buildings."
+  ✓ [63/222] 015_pexels_3279259.mp4
+      "The camera captures close-up shots of plants with sunlight filtering through, showcasing a gradual focus shift."
+  ✓ [64/222] 015_pexels_36385440.mp4
+      "A busy street scene with people walking under umbrellas on a rainy day."
+  ✓ [65/222] 016_pexels_36351721.mp4
+      "A busy urban street scene with pedestrians and vehicles moving past a modern building."
+  ✓ [66/222] 016_pexels_37590532.mp4
+      "The camera captures a close-up view of yellow flowers among green leaves, with slight changes in focus and framing."
+  ✓ [67/222] 016_pexels_31750563.mp4
+      "The camera captures a bustling street scene with historic buildings and moving vehicles."
+  ✓ [68/222] 016_pexels_5220217.mp4
+      "A person stands under an umbrella while talking on the phone in a busy urban street."
+  ✓ [69/222] 017_pexels_17014743.mp4
+      "The camera captures a cityscape with buildings and streets, showing slight changes in the view over time."
+  ✓ [70/222] 017_pexels_38212555.mp4
+      "The camera captures a rainy urban street scene with buildings and a parked police car."
+  ✓ [71/222] 018_pexels_27860124.mp4
+      "A busy urban intersection during a heavy rainstorm with vehicles and pedestrians."
+  ✓ [72/222] 017_pexels_37339280.mp4
+      "The camera captures a close-up view of blooming white flowers against a blue water background."
+  ✓ [73/222] 017_pexels_7259509.mp4
+      "A group of construction workers crosses a city street while vehicles pass by."
+  ✓ [74/222] 018_pexels_32161015.mp4
+      "The camera captures a panoramic view of a city skyline with buildings and trees, transitioning from morning light to a brighter scene."
+  ✓ [75/222] 014_pexels_37192945.mp4
+      "The camera captures silhouettes of people moving through a modern indoor space with large windows."
+  ✓ [76/222] 019_pexels_28246490.mp4
+      "A tram stops at a busy urban station as passengers board and disembark."
+  ✓ [77/222] 019_pexels_31680937.mp4
+      "The camera captures blooming magnolia flowers with sunlight filtering through the branches."
+  ✓ [78/222] 018_pexels_30346958.mp4
+      "The camera captures a busy street scene with moving vehicles and pedestrians."
+  ✓ [79/222] 018_pexels_7437530.mp4
+      "The camera captures a close-up view of blooming flowers on branches, with a gradual shift in focus and depth."
+  ✓ [80/222] 020_pexels_14449615.mp4
+      "A flock of birds takes flight from a power line in an urban setting."
+  ✓ [81/222] 019_pexels_5220216.mp4
+      "A person walks along a rainy street while holding an umbrella."
+  ✓ [82/222] 019_pexels_36731010.mp4
+      "A panoramic view of a cityscape with buildings and a train line under a cloudy sky."
+  ✓ [83/222] 021_pexels_3405740.mp4
+      "A busy staircase with people descending at night."
+  ✓ [84/222] 020_pexels_25746458.mp4
+      "The camera captures blooming flowers with sunlight filtering through the branches."
+  ✓ [85/222] 021_pexels_37329404.mp4
+      "A person riding a bicycle with an umbrella on a rainy street at night."
+  ✓ [86/222] 021_pexels_4808645.mp4
+      "The camera captures a quiet urban street scene with buildings and trees, showing a consistent view over time."
+  ✓ [87/222] 022_pexels_18826297.mp4
+      "The camera captures a busy city street with moving cars and pedestrians as the light changes from day to evening."
+  ✓ [88/222] 020_pexels_37689057.mp4
+      "A busy transit station entrance with people moving quickly in and out."
+  ✓ [89/222] 021_pexels_38270298.mp4
+      "The camera captures a close-up view of vibrant red flowers amidst green foliage."
+  ✓ [90/222] 022_pexels_35200139.mp4
+      "The camera captures a skyline at dusk with reflections on the water."
+  ✓ [91/222] 020_pexels_36147287.mp4
+      "A busy street scene with people walking under umbrellas near a fast food restaurant."
+  ✓ [92/222] 022_pexels_6156641.mp4
+      "The camera captures vibrant pink bougainvillea flowers swaying gently in a lush green setting."
+  ✓ [93/222] 023_pexels_10145960.mp4
+      "The camera captures the upward view of a tree with purple flowers, showcasing its trunk and branches."
+  ✓ [94/222] 023_pexels_1551489.mp4
+      "The camera shows a digital clock displaying 6:30 AM in a dimly lit environment."
+  ✓ [95/222] 023_pexels_13657875.mp4
+      "A busy street scene with people walking under umbrellas on a rainy day."
+  ✓ [96/222] 022_pexels_36385439.mp4
+      "A bustling market scene with people walking under umbrellas on a rainy day."
+  ✓ [97/222] 024_pexels_36147943.mp4
+      "A street vendor sells corn from a cart while pedestrians walk by under umbrellas in the rain."
+  ✓ [98/222] 025_pexels_20224843.mp4
+      "The camera captures a panoramic view of a city skyline at sunrise, with the sun gradually rising and illuminating the buildings."
+  ✓ [99/222] 025_pexels_6297145.mp4
+      "A man and a woman walk side by side under umbrellas while holding coffee cups on a rainy street."
+  ✓ [100/222] 023_pexels_29667573.mp4
+      "The camera captures a busy urban intersection with pedestrians crossing in front of modern buildings."
+  ✓ [101/222] 024_pexels_37317344.mp4
+      "A cyclist rides through a quiet street with traffic lights and buildings."
+  ✓ [102/222] 024_pexels_37941786.mp4
+      "A bird is perched among blooming branches with pink flowers."
+  ✓ [103/222] 025_pexels_8746937.mp4
+      "The camera captures a close-up of purple flowers with a bee hovering nearby."
+  ✓ [104/222] 025_pexels_7223729.mp4
+      "A woman walks briskly down a city street while holding a coffee cup and an umbrella."
+  ✓ [105/222] 026_pexels_33771800.mp4
+      "The camera captures a busy street scene with people walking in the rain near a historical building."
+  ✓ [106/222] 026_pexels_29562700.mp4
+      "A busy urban intersection with pedestrians crossing the street."
+  ✓ [107/222] 026_pexels_4085163.mp4
+      "The camera captures a close-up view of white flowers swaying gently in the breeze against a grassy background."
+  ✓ [108/222] 024_pexels_3680683.mp4
+      "The camera captures a bustling urban scene with pedestrians walking along a modern street."
+  ✓ [109/222] 026_pexels_35032625.mp4
+      "A tram moves through a wet urban street at night, with reflections on the pavement."
+  ✓ [110/222] 027_pexels_36723323.mp4
+      "The camera captures a panoramic view of a city skyline with buildings and rooftops."
+  ✓ [111/222] 027_pexels_34731181.mp4
+      "The camera captures a close-up of blooming purple flowers with people walking in the background."
+  ✓ [112/222] 027_pexels_4570394.mp4
+      "A rainy street scene at night with a person walking and traffic lights visible."
+  ✓ [113/222] 028_pexels_3391049.mp4
+      "People are walking up and down a staircase in the rain at night."
+  ✓ [114/222] 027_pexels_37697213.mp4
+      "A busy transit station entrance with people moving in and out."
+  ✓ [115/222] 028_pexels_3422467.mp4
+      "The camera captures a close-up view of white flowers and green leaves, with slight changes in focus and arrangement across the clip."
+  ✓ [116/222] 029_pexels_20606520.mp4
+      "A busy street scene with pedestrians walking alongside vehicles in a city."
+  ✓ [117/222] 029_pexels_37420458.mp4
+      "The camera captures a view through a window of a rainy street, showing pedestrians with umbrellas and passing vehicles."
+  ✓ [118/222] 028_pexels_38380402.mp4
+      "A man leans on a railing, gazing at a city skyline filled with illuminated buildings at night."
+  ✓ [119/222] 029_pexels_9897062.mp4
+      "A man is smoking a cigarette by a dimly lit riverside at night."
+  ✓ [120/222] 028_pexels_36351711.mp4
+      "The camera captures a busy street scene with moving cars alongside a modern building."
+  ✓ [121/222] 030_pexels_11933356.mp4
+      "The camera captures a close-up view of pink flowers surrounded by autumn leaves swaying gently in the breeze."
+  ✓ [122/222] 029_pexels_4969724.mp4
+      "The camera captures a close-up view of vibrant red flowers swaying gently in the breeze."
+  ✓ [123/222] 030_pexels_3804704.mp4
+      "A train moves along an elevated track in a city street as the evening light fades."
+  ✓ [124/222] 030_pexels_36147282.mp4
+      "The camera captures a busy street scene with people walking under umbrellas near food establishments."
+  ✓ [125/222] 030_pexels_33647947.mp4
+      "The camera captures an aerial view of a brightly lit urban area at night, showcasing streets and buildings."
+  ✓ [126/222] 032_pexels_31143075.mp4
+      "The camera captures a close-up view of white flowers on a branch with a blurred background."
+  ✓ [127/222] 031_pexels_8309549.mp4
+      "The camera captures close-up views of blooming apple flowers on a tree branch."
+  ✓ [128/222] 031_pexels_9897055.mp4
+      "A person walks along a leaf-covered path beside a river at night."
+  ✓ [129/222] 031_pexels_35925419.mp4
+      "The camera captures a nighttime view of a city street with moving cars and illuminated buildings."
+  ✓ [130/222] 031_pexels_18073399.mp4
+      "A busy city street at night with moving vehicles and illuminated buildings."
+  ✓ [131/222] 032_pexels_36351703.mp4
+      "A busy urban street scene with pedestrians and vehicles moving through an intersection."
+  ✓ [132/222] 032_pexels_5688500.mp4
+      "A wet city street at night with moving vehicles and colorful reflections on the pavement."
+  ✓ [133/222] 033_pexels_19358179.mp4
+      "The camera captures a moving view of a city skyline along a river, showcasing tall buildings and a bridge."
+  ✓ [134/222] 033_pexels_25744925.mp4
+      "The camera captures a close-up view of flowering branches with sunlight filtering through the leaves."
+  ✓ [135/222] 033_pexels_30702301.mp4
+      "A busy urban transit station with people walking and trams arriving."
+  ✓ [136/222] 032_pexels_32642510.mp4
+      "The camera captures a nighttime urban intersection with moving vehicles and illuminated buildings."
+  ✓ [137/222] 033_pexels_35269877.mp4
+      "A group of people walking past a mosque on a rainy day."
+  ✓ [138/222] 034_pexels_30389631.mp4
+      "The camera captures a close-up view of blue flowers swaying gently in a lush green environment."
+  ✓ [139/222] 035_pexels_6443867.mp4
+      "A person in red pajamas is getting out of bed and preparing to put on slippers."
+  ✓ [140/222] 035_pexels_19242425.mp4
+      "The camera captures a busy urban intersection at night with flowing traffic and illuminated buildings."
+  ✓ [141/222] 034_pexels_34453386.mp4
+      "A city street with buildings on either side and a mountain in the background, showing increasing vehicle presence."
+  ✓ [142/222] 034_pexels_35709129.mp4
+      "A person walks down a narrow, wet pathway lined with green chairs and umbrellas."
+  ✓ [143/222] 035_pexels_30317536.mp4
+      "A rickshaw moves through a rainy street with pedestrians and vehicles in the background."
+  ✓ [144/222] 034_pexels_36139212.mp4
+      "A busy street scene with cars and a person on a scooter moving through the city."
+  ✓ [145/222] 035_pexels_8746675.mp4
+      "The camera captures a close-up view of vibrant purple flowers swaying gently in the breeze."
+  ✓ [146/222] 036_pexels_14935364.mp4
+      "The camera captures a panoramic view of a city skyline with a prominent tower as birds fly across the sky."
+  ✓ [147/222] 036_pexels_37339281.mp4
+      "A bumblebee hovers around blooming white flowers in a garden."
+  ✓ [148/222] 036_pexels_3222806.mp4
+      "A rainy urban scene with a red bus and a pedestrian walking past."
+  ✓ [149/222] 037_pexels_27862415.mp4
+      "Children are walking with umbrellas on a grassy field in a school setting."
+  ✓ [150/222] 037_pexels_36491188.mp4
+      "The camera captures a close-up view of a flowering branch amidst green foliage."
+  ✓ [151/222] 037_pexels_35865902.mp4
+      "The camera captures a panoramic view of a city skyline with buildings and a cloudy sky."
+  ✓ [152/222] 037_pexels_5321848.mp4
+      "A man in a pink sweater stands outside a modern building, sipping from a coffee cup."
+  ✓ [153/222] 038_pexels_31114641.mp4
+      "The camera captures a wet pavement in a dimly lit area with minimal movement in the background."
+  ✓ [154/222] 038_pexels_32215804.mp4
+      "The camera captures a view of a city street lined with illuminated buildings at dusk."
+  ✓ [155/222] 038_pexels_4480973.mp4
+      "A group of people walking together in an urban environment, holding coffee cups."
+  ✓ [156/222] 039_pexels_34453388.mp4
+      "The camera captures a street scene with buildings and a mountain backdrop, showing moving cars and pedestrians."
+  ✓ [157/222] 039_pexels_31385665.mp4
+      "A person in a raincoat walks past a woman holding a traditional umbrella in a narrow street."
+  ✓ [158/222] 038_pexels_4139799.mp4
+      "The camera captures a blooming tree with white flowers against a clear blue sky."
+  ✓ [159/222] 039_pexels_20331101.mp4
+      "A busy bus terminal at night with people waiting and buses arriving."
+  ✓ [160/222] 036_pexels_7316617.mp4
+      "The camera captures a city street scene transitioning from dusk to night with illuminated buildings."
+  ✓ [161/222] 040_pexels_3206478.mp4
+      "A man in a brown coat is looking at his phone while standing in an urban setting."
+  ✓ [162/222] 039_pexels_37602119.mp4
+      "The camera captures a close-up view of a magnolia tree with white flowers and fallen petals on the grass."
+  ✓ [163/222] 040_pexels_36147280.mp4
+      "The camera captures a bustling street market scene with people walking under umbrellas."
+  ✓ [164/222] 040_pexels_9334438.mp4
+      "The camera captures a panoramic view of a cityscape transitioning from dusk to evening."
+  ✓ [165/222] 040_pexels_8746763.mp4
+      "A close-up of purple flowers with a bee hovering around them."
+  ✓ [166/222] 041_pexels_30488070.mp4
+      "A busy street scene with pedestrians carrying umbrellas crossing at a brightly lit intersection."
+  ✓ [167/222] 041_pexels_3422958.mp4
+      "The camera captures a close-up of a flowering plant with sunlight filtering through the leaves."
+  ✓ [168/222] 041_pexels_34597908.mp4
+      "The camera captures a city street scene with a red vehicle moving past a historic building and modern skyscraper."
+  ✓ [169/222] 042_pexels_32266696.mp4
+      "The camera captures a busy street scene with pedestrians and vehicles moving through a rainy urban environment."
+  ✓ [170/222] 042_pexels_13580746.mp4
+      "The camera captures a busy urban highway with moving traffic and tall buildings."
+  ✓ [171/222] 041_pexels_3971949.mp4
+      "A woman walks along a street, sipping coffee and adjusting her hair."
+  ✓ [172/222] 042_pexels_4863163.mp4
+      "The camera captures close-up shots of flowering plants with a bee, showcasing a gradual shift in focus and lighting."
+  ✓ [173/222] 042_pexels_35662023.mp4
+      "The camera captures a panoramic view of a suburban area with houses and trees under a clear sky."
+  ✓ [174/222] 043_pexels_35165625.mp4
+      "The camera captures a panoramic view of a cityscape with buildings and cranes under a cloudy sky."
+  ✓ [175/222] 043_pexels_4159285.mp4
+      "The camera captures vibrant trees with pink flowers against a clear blue sky."
+  ✓ [176/222] 043_pexels_35767995.mp4
+      "A bustling alleyway adorned with colorful umbrellas as people walk by with umbrellas in the rain."
+  ✓ [177/222] 044_pexels_34597902.mp4
+      "A busy urban intersection with pedestrians crossing and vehicles moving."
+  ✓ [178/222] 044_pexels_7251549.mp4
+      "A man walks across a crosswalk at night in an urban setting."
+  ✓ [179/222] 044_pexels_31145798.mp4
+      "The camera captures a close-up view of blooming flowers in a garden, gradually revealing more of the scene."
+  ✓ [180/222] 044_pexels_9481660.mp4
+      "A busy street scene at night during heavy rain, with vehicles navigating through flooded roads."
+  ✓ [181/222] 043_pexels_855646.mp4
+      "The camera captures a city skyline transitioning from dusk to dawn with moving traffic below."
+  ✓ [182/222] 045_pexels_19129214.mp4
+      "A man in a suit walks down a city street, glancing around as he moves."
+  ✓ [183/222] 045_pexels_29773426.mp4Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+      "The camera captures a busy street scene with vehicles moving along a wet road."
+  ✓ [184/222] 045_pexels_29111908.mp4
+      "The camera captures a serene park scene with blooming flowers and people strolling along a path."
+  ✓ [185/222] 046_pexels_34690801.mp4
+      "An aerial view of a city street at night, showcasing moving vehicles and illuminated buildings."
+  ✓ [186/222] 046_pexels_36683552.mp4
+      "A butterfly flits among colorful flowers in a garden."
+  ✓ [187/222] 045_pexels_36244108.mp4
+      "The camera captures a nighttime cityscape with illuminated buildings as it moves past a bridge."
+  ✓ [188/222] 046_pexels_36244304.mp4
+      "A person sits by a window, sipping a drink while looking out at a cityscape during sunset."
+  ✓ [189/222] 046_pexels_36435116.mp4
+      "A group of people with umbrellas walks through a wet area near a mosque on a cloudy day."
+  ✓ [190/222] 047_pexels_36236473.mp4
+      "People walk along a waterfront area with boats and umbrellas on a rainy day."
+  ✓ [191/222] 047_pexels_36723193.mp4
+      "The camera captures a panoramic view of a city skyline with buildings and a cloudy sky."
+  ✓ [192/222] 047_pexels_37499724.mp4
+      "The camera captures a close-up view of white flowers with yellow centers, slightly shifting in focus."
+  ✓ [193/222] 048_pexels_1179813.mp4
+      "The camera focuses on blooming blue flowers, gradually zooming in on their details."
+  ✓ [194/222] 048_pexels_34900258.mp4
+      "People are disembarking from a tram at a stop."
+  ✓ [195/222] 048_pexels_32293162.mp4
+      "The camera captures a panoramic view of a cityscape with moving clouds overhead."
+  ✓ [196/222] 047_pexels_4455203.mp4
+      "The camera captures a busy street scene at night with moving vehicles and pedestrians."
+  ✓ [197/222] 048_pexels_5220456.mp4
+      "A person holding an umbrella raises their arm in a vibrant urban setting."
+  ✓ [198/222] 049_pexels_13519114.mp4
+      "A butterfly flits among white flowers in a lush green setting."
+  ✓ [199/222] 049_pexels_34705683.mp4
+      "A quiet street scene at night with pedestrians walking."
+  ✓ [200/222] 049_pexels_35011827.mp4
+      "A busy street scene with pedestrians walking along a shopping area."
+  ✓ [201/222] 049_pexels_36600527.mp4
+      "A busy urban intersection with pedestrians and vehicles moving through the scene."
+  ✓ [202/222] 050_pexels_19095336.mp4
+      "A busy street scene at night filled with motorcycles waiting at a traffic light."
+  ✓ [203/222] 050_pexels_26233703.mp4
+      "A person is cleaning the floor of a dimly lit corridor lined with closed shop shutters."
+  ✓ [204/222] 050_pexels_28762470.mp4
+      "Two people stand under an umbrella in the rain, appearing to have a conversation."
+  ✓ [205/222] 050_pexels_35475594.mp4
+      "A small bird is perched among twigs and foliage, slightly shifting its position."
+  ✓ [206/222] 1044-142621375_medium.mp4
+      "The camera captures a bustling city street with pedestrians and vehicles moving through the scene."
+  ✓ [207/222] 13753713_2160_3840_30fps.mp4
+      "The camera captures a city skyline with a Ferris wheel that changes colors as night falls."
+  ✓ [208/222] 16157518_1080_1920_30fps.mp4
+      "A red tram moves along a cobblestone street, stopping to pick up passengers."
+  ✓ [209/222] 15970039_3840_2160_60fps.mp4
+      "The camera captures a panoramic view of a historic city with illuminated buildings during twilight."
+  ✓ [210/222] 16213150_1080_1920_60fps.mp4
+      "A flock of sheep grazes in a grassy field with poppies in the foreground."
+  ✓ [211/222] 15408654_3840_2160_60fps.mp4
+      "A dog is resting on the ground with its eyes closed."
+  ✓ [212/222] 15997711_3840_2160_25fps.mp4
+      "The camera captures a vibrant harbor scene with colorful buildings and boats along the water."
+  ✓ [213/222] 16183564_4094_2160_30fps.mp4
+      "The camera captures a quiet urban street with hanging decorative bubbles and parked vehicles."
+  ✓ [214/222] 5021964-hd_1920_1080_30fps.mp4
+      "The camera captures an aerial view of a cityscape featuring a prominent church and surrounding buildings near a river."
+  ✓ [215/222] 16246207_1440_2560_50fps.mp4
+      "The camera captures a moving boat passing by a historic building along the waterfront."
+  ✓ [216/222] 16275063_2560_1440_30fps.mp4
+      "A hot air balloon floats gracefully over a scenic landscape during sunrise."
+  ✓ [217/222] 16247024_3840_2160_60fps.mp4
+      "The camera captures a silhouette of the Taj Mahal against a dawn sky."
+  ✓ [218/222] 16238023_2160_3840_30fps.mp4
+      "Two riders on horseback are seen moving across a lush green landscape."
+  ✓ [219/222] 16210187_3840_2160_30fps.mp4
+      "The camera captures a scenic view of a harbor filled with colorful boats and surrounded by lush hills."
+  ✓ [220/222] 16257155_3840_2160_50fps.mp4
+      "The camera captures a street scene transitioning from a quiet road to a busy intersection with vehicles and pedestrians."
+  ✓ [221/222] vecteezy_hong-kong-landscape_1624269.mp4
+      "Aerial view of a city skyline at sunrise with clouds and reflections on the water."
+  ✓ [222/222] 16238950_3840_2160_60fps.mp4
+      "A yellow buoy is seen bobbing in turbulent ocean waters throughout the clip."
+
+  Embedding 222 captions with CLIP text encoder...
+Loading weights:   0%|          | 0/398 [00:00<?, ?it/s]Loading weights: 100%|██████████| 398/398 [00:00<00:00, 83600.41it/s]
+
+============================================================
+  Captioned 222/222 clips
+  Saved: captions_v2.json
+============================================================
+
+✅ Done! Try: python multi_index.py search -q "busy city street at night"

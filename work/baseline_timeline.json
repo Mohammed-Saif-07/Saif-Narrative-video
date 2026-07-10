@@ -1,0 +1,50 @@
+{
+  "total_duration": 24.0,
+  "total_shots": 4,
+  "shots": [
+    {
+      "clip": "16247024_3840_2160_60fps.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 0.0,
+      "timeline_out": 6.0,
+      "transition": "fade_in",
+      "beat_id": 1,
+      "beat_description": "sunrise over a calm ocean with gentle waves lapping at the shore",
+      "match_score": 0.2298
+    },
+    {
+      "clip": "049_pexels_34705683.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 6.0,
+      "timeline_out": 12.0,
+      "transition": "cut",
+      "beat_id": 2,
+      "beat_description": "quiet streets lined with quaint houses and the first light of day illuminating the facades",
+      "match_score": 0.2734
+    },
+    {
+      "clip": "024_pexels_36147943.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 12.0,
+      "timeline_out": 18.0,
+      "transition": "cut",
+      "beat_id": 3,
+      "beat_description": "vendors setting up colorful stalls in a bustling market square with fresh produce and handmade goods",
+      "match_score": 0.2696
+    },
+    {
+      "clip": "020_pexels_36147287.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 18.0,
+      "timeline_out": 24.0,
+      "transition": "cut",
+      "beat_id": 4,
+      "beat_description": "a lively market scene filled with people chatting, shopping, and laughing amidst vibrant decorations",
+      "match_score": 0.2925
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+[
+  {
+    "id": "easy_01",
+    "query": "city skyline",
+    "difficulty": "easy",
+    "type": "single_concept",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "018_pexels_32161015.mp4",
+        "top5_hits": 3
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "033_pexels_19358179.mp4",
+        "top5_hits": 5
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "017_pexels_17014743.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "018_pexels_32161015.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "easy_02",
+    "query": "ocean waves",
+    "difficulty": "easy",
+    "type": "single_concept",
+    "relevant_count": 3,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "16238950_3840_2160_60fps.mp4",
+        "top5_hits": 1
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "16238950_3840_2160_60fps.mp4",
+        "top5_hits": 1
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "048_pexels_1179813.mp4",
+        "top5_hits": 1
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "16238950_3840_2160_60fps.mp4",
+        "top5_hits": 2
+      }
+    }
+  },
+  {
+    "id": "easy_03",
+    "query": "coffee",
+    "difficulty": "easy",
+    "type": "single_concept",
+    "relevant_count": 12,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "008_pexels_8164477.mp4",
+        "top5_hits": 5
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "001_pexels_7224870.mp4",
+        "top5_hits": 5
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "005_pexels_4484027.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "001_pexels_7224870.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "easy_04",
+    "query": "tram",
+    "difficulty": "easy",
+    "type": "single_concept",
+    "relevant_count": 5,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "026_pexels_35032625.mp4",
+        "top5_hits": 3
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "019_pexels_28246490.mp4",
+        "top5_hits": 4
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "048_pexels_34900258.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "048_pexels_34900258.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "easy_05",
+    "query": "flowers",
+    "difficulty": "easy",
+    "type": "single_concept",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "029_pexels_4969724.mp4",
+        "top5_hits": 2
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "026_pexels_4085163.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "018_pexels_7437530.mp4",
+        "top5_hits": 2
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "048_pexels_1179813.mp4",
+        "top5_hits": 4
+      }
+    }
+  },
+  {
+    "id": "medium_01",
+    "query": "people walking at night",
+    "difficulty": "medium",
+    "type": "two_concept",
+    "relevant_count": 14,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "003_pexels_9921125.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "028_pexels_3391049.mp4",
+        "top5_hits": 5
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "049_pexels_34705683.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "011_pexels_3371268.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "medium_02",
+    "query": "cars on rainy street",
+    "difficulty": "medium",
+    "type": "two_concept",
+    "relevant_count": 12,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "032_pexels_5688500.mp4",
+        "top5_hits": 2
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "006_pexels_20350798.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "005_pexels_27583979.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "006_pexels_20350798.mp4",
+        "top5_hits": 2
+      }
+    }
+  },
+  {
+    "id": "medium_03",
+    "query": "people with umbrellas",
+    "difficulty": "medium",
+    "type": "two_concept",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "004_pexels_5220733.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "043_pexels_35767995.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "048_pexels_5220456.mp4",
+        "top5_hits": 2
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "023_pexels_13657875.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "medium_04",
+    "query": "aerial city",
+    "difficulty": "medium",
+    "type": "two_concept",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "030_pexels_33647947.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "vecteezy_hong-kong-landscape_1624269.mp4",
+        "top5_hits": 4
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "017_pexels_17014743.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "030_pexels_33647947.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "medium_05",
+    "query": "busy street market",
+    "difficulty": "medium",
+    "type": "two_concept",
+    "relevant_count": 10,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "013_pexels_36147283.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "022_pexels_36385439.mp4",
+        "top5_hits": 5
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "018_pexels_30346958.mp4",
+        "top5_hits": 1
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "013_pexels_36147283.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "hard_01",
+    "query": "aerial view of city with traffic at night",
+    "difficulty": "hard",
+    "type": "specific_composition",
+    "relevant_count": 7,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "015_pexels_11107880.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "030_pexels_33647947.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "046_pexels_34690801.mp4",
+        "top5_hits": 4
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "046_pexels_34690801.mp4",
+        "top5_hits": 5
+      }
+    }
+  },
+  {
+    "id": "hard_02",
+    "query": "city skyline reflected in water",
+    "difficulty": "hard",
+    "type": "specific_composition",
+    "relevant_count": 6,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "022_pexels_35200139.mp4",
+        "top5_hits": 2
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "022_pexels_35200139.mp4",
+        "top5_hits": 4
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "022_pexels_35200139.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "022_pexels_35200139.mp4",
+        "top5_hits": 4
+      }
+    }
+  },
+  {
+    "id": "hard_03",
+    "query": "rainy night street with neon lights and reflections",
+    "difficulty": "hard",
+    "type": "specific_composition",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "032_pexels_5688500.mp4",
+        "top5_hits": 5
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "009_pexels_32284502.mp4",
+        "top5_hits": 3
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "006_pexels_20350798.mp4",
+        "top5_hits": 4
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "032_pexels_5688500.mp4",
+        "top5_hits": 4
+      }
+    }
+  },
+  {
+    "id": "hard_04",
+    "query": "busy urban intersection with pedestrians and vehicles",
+    "difficulty": "hard",
+    "type": "specific_composition",
+    "relevant_count": 13,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "042_pexels_32266696.mp4",
+        "top5_hits": 2
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "049_pexels_36600527.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "044_pexels_34597902.mp4",
+        "top5_hits": 2
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "007_pexels_36511312.mp4",
+        "top5_hits": 4
+      }
+    }
+  },
+  {
+    "id": "hard_05",
+    "query": "aerial historic city with church and river",
+    "difficulty": "hard",
+    "type": "specific_composition",
+    "relevant_count": 2,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "5021964-hd_1920_1080_30fps.mp4",
+        "top5_hits": 2
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "5021964-hd_1920_1080_30fps.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "5021964-hd_1920_1080_30fps.mp4",
+        "top5_hits": 1
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "5021964-hd_1920_1080_30fps.mp4",
+        "top5_hits": 2
+      }
+    }
+  },
+  {
+    "id": "attribute_01",
+    "query": "peaceful morning scene",
+    "difficulty": "attribute",
+    "type": "mood_time",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "007_pexels_26655205.mp4",
+        "top5_hits": 5
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "018_pexels_32161015.mp4",
+        "top5_hits": 2
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.3333333333333333,
+        "first_relevant_rank": 3,
+        "top1": "040_pexels_9334438.mp4",
+        "top5_hits": 1
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "018_pexels_32161015.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "attribute_02",
+    "query": "dramatic stormy weather",
+    "difficulty": "attribute",
+    "type": "mood_weather",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "017_pexels_17014743.mp4",
+        "top5_hits": 3
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "029_pexels_37420458.mp4",
+        "top5_hits": 3
+      },
+      "caption": {
+        "recall@3": 0.0,
+        "recall@5": 0.0,
+        "mrr": 0.05263157894736842,
+        "first_relevant_rank": 19,
+        "top1": "040_pexels_9334438.mp4",
+        "top5_hits": 0
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "044_pexels_9481660.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "attribute_03",
+    "query": "quiet empty city street",
+    "difficulty": "attribute",
+    "type": "mood_scene",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "017_pexels_17014743.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "002_pexels_13633622.mp4",
+        "top5_hits": 5
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "021_pexels_4808645.mp4",
+        "top5_hits": 3
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "002_pexels_13633622.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "attribute_04",
+    "query": "serene nature scene",
+    "difficulty": "attribute",
+    "type": "mood_scene",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "020_pexels_25746458.mp4",
+        "top5_hits": 5
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "012_pexels_20374480.mp4",
+        "top5_hits": 3
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "045_pexels_29111908.mp4",
+        "top5_hits": 2
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "012_pexels_20374480.mp4",
+        "top5_hits": 3
+      }
+    }
+  },
+  {
+    "id": "attribute_05",
+    "query": "moody rainy night",
+    "difficulty": "attribute",
+    "type": "mood_time_weather",
+    "relevant_count": 15,
+    "methods": {
+      "CLIP": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "032_pexels_5688500.mp4",
+        "top5_hits": 4
+      },
+      "keyword": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "006_pexels_20350798.mp4",
+        "top5_hits": 4
+      },
+      "caption": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 0.5,
+        "first_relevant_rank": 2,
+        "top1": "028_pexels_3391049.mp4",
+        "top5_hits": 2
+      },
+      "hybrid": {
+        "recall@3": 1.0,
+        "recall@5": 1.0,
+        "mrr": 1.0,
+        "first_relevant_rank": 1,
+        "top1": "006_pexels_20350798.mp4",
+        "top5_hits": 4
+      }
+    }
+  }
+]

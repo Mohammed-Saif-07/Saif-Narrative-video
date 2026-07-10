@@ -1,0 +1,200 @@
+
+📊 Evaluating 3 retrieval methods on 20 benchmark queries
+
+  Benchmark: benchmark_v2.json
+  Loading CLIP model...
+
+  "city skyline"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=018_pexels_32161015.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=033_pexels_19358179.mp4
+    caption  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=017_pexels_17014743.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=018_pexels_32161015.mp4
+
+  "ocean waves"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=16238950_3840_2160_60fps.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=16238950_3840_2160_60fps.mp4
+    caption  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=048_pexels_1179813.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=16238950_3840_2160_60fps.mp4
+
+  "coffee"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=008_pexels_8164477.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=001_pexels_7224870.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=005_pexels_4484027.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=001_pexels_7224870.mp4
+
+  "tram"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=026_pexels_35032625.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=019_pexels_28246490.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=048_pexels_34900258.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=048_pexels_34900258.mp4
+
+  "flowers"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=029_pexels_4969724.mp4
+    keyword  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=026_pexels_4085163.mp4
+    caption  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=018_pexels_7437530.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=048_pexels_1179813.mp4
+
+  "people walking at night"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=003_pexels_9921125.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=028_pexels_3391049.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=049_pexels_34705683.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=011_pexels_3371268.mp4
+
+  "cars on rainy street"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=032_pexels_5688500.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=006_pexels_20350798.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=005_pexels_27583979.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=006_pexels_20350798.mp4
+
+  "people with umbrellas"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=004_pexels_5220733.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=043_pexels_35767995.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=048_pexels_5220456.mp4
+    hybrid   R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=023_pexels_13657875.mp4
+
+  "aerial city"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=030_pexels_33647947.mp4
+    keyword  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=vecteezy_hong-kong-landscape_1624269.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=017_pexels_17014743.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=030_pexels_33647947.mp4
+
+  "busy street market"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=013_pexels_36147283.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=022_pexels_36385439.mp4
+    caption  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=018_pexels_30346958.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=013_pexels_36147283.mp4
+
+  "aerial view of city with traffic at night"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=015_pexels_11107880.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=030_pexels_33647947.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=046_pexels_34690801.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=046_pexels_34690801.mp4
+
+  "city skyline reflected in water"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=022_pexels_35200139.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=022_pexels_35200139.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=022_pexels_35200139.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=022_pexels_35200139.mp4
+
+  "rainy night street with neon lights and reflections"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=032_pexels_5688500.mp4
+    keyword  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=009_pexels_32284502.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=006_pexels_20350798.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=032_pexels_5688500.mp4
+
+  "busy urban intersection with pedestrians and vehicles"
+    CLIP     R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=042_pexels_32266696.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=049_pexels_36600527.mp4
+    caption  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=044_pexels_34597902.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=007_pexels_36511312.mp4
+
+  "aerial historic city with church and river"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=5021964-hd_1920_1080_30fps.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=5021964-hd_1920_1080_30fps.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=5021964-hd_1920_1080_30fps.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=5021964-hd_1920_1080_30fps.mp4
+
+  "peaceful morning scene"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=007_pexels_26655205.mp4
+    keyword  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=018_pexels_32161015.mp4
+    caption  R@3=1 R@5=1 MRR=0.333 first_rel=3 top1=040_pexels_9334438.mp4
+    hybrid   R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=018_pexels_32161015.mp4
+
+  "dramatic stormy weather"
+    CLIP     R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=017_pexels_17014743.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=029_pexels_37420458.mp4
+    caption  R@3=0 R@5=0 MRR=0.053 first_rel=19 top1=040_pexels_9334438.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=044_pexels_9481660.mp4
+
+  "quiet empty city street"
+    CLIP     R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=017_pexels_17014743.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=002_pexels_13633622.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=021_pexels_4808645.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=002_pexels_13633622.mp4
+
+  "serene nature scene"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=020_pexels_25746458.mp4
+    keyword  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=012_pexels_20374480.mp4
+    caption  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=045_pexels_29111908.mp4
+    hybrid   R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=012_pexels_20374480.mp4
+
+  "moody rainy night"
+    CLIP     R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=032_pexels_5688500.mp4
+    keyword  R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=006_pexels_20350798.mp4
+    caption  R@3=1 R@5=1 MRR=0.500 first_rel=2 top1=028_pexels_3391049.mp4
+    hybrid   R@3=1 R@5=1 MRR=1.000 first_rel=1 top1=006_pexels_20350798.mp4
+
+============================================================
+  OVERALL METRICS
+============================================================
+  CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.925
+  keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.867
+  caption  Recall@3=0.950 Recall@5=0.950 MRR=0.736
+  hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.925
+
+============================================================
+  BY DIFFICULTY
+============================================================
+  attribute
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.800
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.767
+    caption  Recall@3=0.800 Recall@5=0.800 MRR=0.577
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.800
+  easy
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.600
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  hard
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  medium
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.867
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.900
+
+============================================================
+  BY QUERY TYPE
+============================================================
+  mood_scene (n=2)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.750
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.750
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.750
+  mood_time (n=1)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.333
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.333
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.500
+  mood_time_weather (n=1)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.500
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  mood_weather (n=1)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.500
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    caption  Recall@3=0.000 Recall@5=0.000 MRR=0.053
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  single_concept (n=5)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.600
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  specific_composition (n=5)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=1.000
+  two_concept (n=5)
+    CLIP     Recall@3=1.000 Recall@5=1.000 MRR=1.000
+    keyword  Recall@3=1.000 Recall@5=1.000 MRR=0.900
+    caption  Recall@3=1.000 Recall@5=1.000 MRR=0.867
+    hybrid   Recall@3=1.000 Recall@5=1.000 MRR=0.900
+
+  Wrote per-query details: work/eval_details_final.json
+
+✅ Done!

@@ -1,0 +1,96 @@
+{
+  "total_duration": 22.5,
+  "total_shots": 4,
+  "crossfade": 0.5,
+  "edge_fade": 0.5,
+  "shots": [
+    {
+      "clip": "16238950_3840_2160_60fps.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 0.0,
+      "timeline_out": 6.0,
+      "transition": "fade_in",
+      "transition_duration": 0.5,
+      "beat_id": 1,
+      "beat_description": "sunrise over a calm ocean with gentle waves lapping at the shore",
+      "match_score": 0.8245,
+      "score_breakdown": {
+        "combined": 0.875,
+        "relevance": 1.0,
+        "hybrid_relevance": 0.8245,
+        "visual_sim": 0.2046,
+        "text_score": 0.8918,
+        "continuity": 0.5,
+        "duration_diversity": 0.5,
+        "aspect_consistency": 1.0
+      }
+    },
+    {
+      "clip": "049_pexels_34705683.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 5.5,
+      "timeline_out": 11.5,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 2,
+      "beat_description": "quiet streets lined with quaint houses and the first light of day illuminating the facades",
+      "match_score": 0.7946,
+      "score_breakdown": {
+        "combined": 0.8133,
+        "relevance": 1.0,
+        "hybrid_relevance": 0.7946,
+        "visual_sim": 0.2694,
+        "text_score": 0.6423,
+        "continuity": 0.401,
+        "duration_diversity": 0.031,
+        "aspect_consistency": 1.0
+      }
+    },
+    {
+      "clip": "022_pexels_36385439.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 11.0,
+      "timeline_out": 17.0,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 3,
+      "beat_description": "vendors setting up colorful stalls in a bustling market square with fresh produce and handmade goods",
+      "match_score": 0.9569,
+      "score_breakdown": {
+        "combined": 0.8061,
+        "relevance": 1.0,
+        "hybrid_relevance": 0.9569,
+        "visual_sim": 0.2665,
+        "text_score": 0.965,
+        "continuity": 0.104,
+        "duration_diversity": 0.406,
+        "aspect_consistency": 1.0
+      }
+    },
+    {
+      "clip": "013_pexels_36147283.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 16.5,
+      "timeline_out": 22.5,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 4,
+      "beat_description": "a lively market scene filled with people chatting, shopping, and laughing amidst vibrant decorations",
+      "match_score": 0.9273,
+      "score_breakdown": {
+        "combined": 0.891,
+        "relevance": 1.0,
+        "hybrid_relevance": 0.9273,
+        "visual_sim": 0.2763,
+        "text_score": 0.9158,
+        "continuity": 0.886,
+        "duration_diversity": 0.082,
+        "aspect_consistency": 1.0
+      }
+    }
+  ]
+}
