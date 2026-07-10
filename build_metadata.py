@@ -1,6 +1,6 @@
 """
-Narrative Video Synthesis — Step 2: Build Clip Metadata
-========================================================
+Narrative Video Synthesis clip metadata builder.
+
 For stock clips (each clip = one shot), this script:
 1. Reads each .mp4 in the clips/ folder
 2. Extracts metadata (duration, resolution, fps)
@@ -22,7 +22,7 @@ def get_video_metadata(video_path: str) -> dict:
     cap = cv2.VideoCapture(video_path)
     
     if not cap.isOpened():
-        print(f"  ⚠️  Could not open: {video_path}")
+        print(f"  Could not open: {video_path}")
         return None
     
     fps = cap.get(cv2.CAP_PROP_FPS)
@@ -52,7 +52,7 @@ def build_metadata(clips_dir: str, output_path: str):
         print(f"No .mp4 files found in {clips_dir}/")
         return
     
-    print(f"\n📂 Found {len(clip_files)} clips in {clips_dir}/\n")
+    print(f"\nFound {len(clip_files)} clips in {clips_dir}/\n")
     
     clips_metadata = []
     total_duration = 0
@@ -80,7 +80,7 @@ def build_metadata(clips_dir: str, output_path: str):
         clips_metadata.append(clip_entry)
         total_duration += meta["duration"]
         
-        print(f"  ✓ {shot_id}: {filename}")
+        print(f"  {shot_id}: {filename}")
         print(f"      {meta['width']}x{meta['height']} | {meta['fps']}fps | {meta['duration']:.1f}s")
     
     # Save metadata
@@ -96,16 +96,13 @@ def build_metadata(clips_dir: str, output_path: str):
     
     # Summary
     avg_dur = total_duration / len(clips_metadata) if clips_metadata else 0
-    print(f"\n{'='*60}")
-    print(f"  CLIP POOL SUMMARY")
-    print(f"{'='*60}")
+    print("\n  Clip pool summary")
     print(f"  Total clips:     {len(clips_metadata)}")
     print(f"  Total duration:  {total_duration:.1f}s ({total_duration/60:.1f} min)")
     print(f"  Avg clip length: {avg_dur:.1f}s")
     print(f"  Metadata saved:  {output_path}")
-    print(f"{'='*60}")
     
-    print(f"\n✅ Done! Next step: run embedding extraction on these clips.")
+    print("\nNext step: run embedding extraction on these clips.")
 
 
 def main():

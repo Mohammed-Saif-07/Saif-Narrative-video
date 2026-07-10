@@ -118,7 +118,7 @@ def main():
                 print("Reached last page.")
                 break
 
-    print(f"Done. Downloaded {downloaded} videos into: {out_dir}")
+    print(f"Downloaded {downloaded} videos into: {out_dir}")
     print(f"Metadata saved at: {metadata_path}")
 
 if __name__ == "__main__":

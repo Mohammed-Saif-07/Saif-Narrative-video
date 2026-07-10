@@ -1,6 +1,6 @@
 """
-Narrative Video Synthesis — Step 1: Shot Detection Pipeline
-============================================================
+Narrative Video Synthesis shot detection pipeline.
+
 This script takes a video, detects cuts (scene changes),
 and splits it into individual shots with metadata.
 
@@ -102,7 +102,7 @@ def split_video_into_shots(video_path: str, scene_list, output_dir: str):
         }
         
         shots_metadata.append(shot_meta)
-        print(f"  ✓ {shot_id}: {start_sec:.1f}s → {end_sec:.1f}s ({duration_sec:.1f}s)")
+        print(f"  {shot_id}: {start_sec:.1f}s to {end_sec:.1f}s ({duration_sec:.1f}s)")
     
     # Save all metadata to a single JSON file
     meta_path = os.path.join(output_dir, "shots_metadata.json")
@@ -113,7 +113,7 @@ def split_video_into_shots(video_path: str, scene_list, output_dir: str):
             "shots": shots_metadata
         }, f, indent=2)
     
-    print(f"\n  📄 Metadata saved to {meta_path}")
+    print(f"\n  Metadata saved to {meta_path}")
     
     return shots_metadata
 
@@ -123,16 +123,13 @@ def print_summary(video_path: str, scene_list, shots_metadata):
     total_duration = sum(s["duration"] for s in shots_metadata)
     avg_duration = total_duration / len(shots_metadata) if shots_metadata else 0
     
-    print(f"\n{'='*60}")
-    print(f"  SHOT DETECTION SUMMARY")
-    print(f"{'='*60}")
+    print("\n  Shot detection summary")
     print(f"  Video:          {os.path.basename(video_path)}")
     print(f"  Total shots:    {len(shots_metadata)}")
     print(f"  Total duration: {total_duration:.1f}s")
     print(f"  Avg shot length:{avg_duration:.1f}s")
     print(f"  Shortest shot:  {min(s['duration'] for s in shots_metadata):.1f}s")
     print(f"  Longest shot:   {max(s['duration'] for s in shots_metadata):.1f}s")
-    print(f"{'='*60}")
 
 
 def main():
@@ -149,24 +146,24 @@ def main():
         return
     
     # Step 1: Detect cuts
-    print(f"\n🎬 Detecting cuts in: {args.input}")
+    print(f"\nDetecting cuts in: {args.input}")
     print(f"   Threshold: {args.threshold}")
     scene_list = detect_scenes(args.input, threshold=args.threshold)
     
     if not scene_list:
-        print("   ⚠️  No cuts detected! Try lowering the threshold (e.g., --threshold 20)")
+        print("   No cuts detected. Try lowering the threshold (e.g., --threshold 20)")
         return
     
     print(f"   Found {len(scene_list)} shots\n")
     
     # Step 2: Split into individual shot files
-    print(f"✂️  Splitting into shots → {args.output_dir}/")
+    print(f"Splitting into shots: {args.output_dir}/")
     shots_metadata = split_video_into_shots(args.input, scene_list, args.output_dir)
     
     # Step 3: Summary
     print_summary(args.input, scene_list, shots_metadata)
     
-    print(f"\n✅ Done! Next steps:")
+    print("\nNext steps:")
     print(f"   1. Check shots in {args.output_dir}/")
     print(f"   2. Run embedding extraction (Step 2) on these shots")
     print(f"   3. Index embeddings into FAISS (Step 3)")

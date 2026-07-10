@@ -1,6 +1,6 @@
 """
-Narrative Video Synthesis — Step 3: Extract CLIP Embeddings
-============================================================
+Narrative Video Synthesis CLIP embedding extraction.
+
 For each clip in the pool, this script:
 1. Extracts N evenly spaced frames (default 5) across the clip
 2. Runs each through CLIP and averages the embeddings (then re-normalizes),
@@ -33,7 +33,7 @@ def load_clip_model(device: str):
     processor = CLIPProcessor.from_pretrained("openai/clip-vit-base-patch32")
     model = model.to(device)
     model.eval()
-    print(f"  ✓ CLIP loaded on {device}\n")
+    print(f"  CLIP loaded on {device}\n")
     return model, processor
 
 
@@ -125,7 +125,7 @@ def main():
         meta = json.load(f)
 
     clips = meta["clips"]
-    print(f"\n🎬 Extracting CLIP embeddings for {len(clips)} clips\n")
+    print(f"\nExtracting CLIP embeddings for {len(clips)} clips\n")
 
     if torch.backends.mps.is_available():
         device = "mps"
@@ -143,7 +143,7 @@ def main():
 
         frames = extract_frames(filepath, num_frames=args.num_frames)
         if not frames:
-            print(f"  ⚠️  Skipping {clip['filename']} (could not read frames)")
+            print(f"  Skipping {clip['filename']} (could not read frames)")
             continue
 
         embedding = get_clip_embedding(model, processor, frames, device)
@@ -158,7 +158,7 @@ def main():
             "embedding": embedding,
         })
 
-        print(f"  ✓ {clip['shot_id']}: {clip['filename']} → {len(frames)} frames → {len(embedding)}-dim vector")
+        print(f"  {clip['shot_id']}: {clip['filename']} -> {len(frames)} frames -> {len(embedding)}-dim vector")
 
     with open(args.output, "w") as f:
         json.dump({
@@ -169,11 +169,11 @@ def main():
             "clips": embeddings_data,
         }, f)
 
-    print(f"\n  📄 Embeddings saved to {args.output}")
+    print(f"\n  Embeddings saved to {args.output}")
     print(f"     ({len(embeddings_data)} clips × {len(embeddings_data[0]['embedding'])}-dim)")
 
     if args.test_query:
-        print(f"\n🔍 Testing query: \"{args.test_query}\"\n")
+        print(f"\nTesting query: \"{args.test_query}\"\n")
 
         query_emb = get_text_embedding(model, processor, args.test_query, device)
 
@@ -185,11 +185,10 @@ def main():
         results.sort(key=lambda x: x[1], reverse=True)
 
         print(f"  {'Rank':<6} {'Score':<8} {'Clip'}")
-        print(f"  {'─'*6} {'─'*8} {'─'*40}")
         for rank, (filename, score) in enumerate(results[:5], 1):
             print(f"  {rank:<6} {score:.4f}   {filename}")
 
-    print(f"\n✅ Done! Your clips are now searchable by text.")
+    print("\nEmbedding extraction complete. Your clips are now searchable by text.")
     print(f"   Try: python extract_embeddings.py -q \"busy city at night\"")
 
 

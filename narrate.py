@@ -1,7 +1,5 @@
 """
-Narrative Video Synthesis — Full Pipeline
-==========================================
-Story in → Video out.
+Narrative Video Synthesis pipeline.
 
 Takes a narrative, breaks it into beats (via LLM on OpenRouter),
 matches each beat to the best clip (via CLIP embeddings),
@@ -29,9 +27,7 @@ from PIL import Image
 from transformers import CLIPProcessor, CLIPModel
 
 
-# ─────────────────────────────────────────────
-# 1. DECOMPOSE NARRATIVE → BEATS (LLM via OpenRouter)
-# ─────────────────────────────────────────────
+# Decompose narrative into beats via OpenRouter.
 
 def decompose_narrative(narrative: str, num_beats: int = 4) -> list[dict]:
     """
@@ -83,9 +79,7 @@ Respond ONLY with a JSON array, no other text. Example format:
     return beats
 
 
-# ─────────────────────────────────────────────
-# 2. MATCH BEATS → CLIPS (CLIP embeddings)
-# ─────────────────────────────────────────────
+# Match beats to clips with CLIP embeddings.
 
 def load_clip_model(device: str):
     """Load CLIP model."""
@@ -222,7 +216,7 @@ def match_beats_to_clips(beats, embeddings_path, model, processor, device,
 
     captions = load_captions(captions_path)
     if captions is None:
-        print(f"   ⚠️  Captions file '{captions_path}' not found — using visual-only relevance")
+        print(f"   Warning: captions file '{captions_path}' not found; using visual-only relevance")
 
     clip_embeddings = []
     for clip in emb_data["clips"]:
@@ -349,9 +343,7 @@ def match_beats_to_clips(beats, embeddings_path, model, processor, device,
     return matches
 
 
-# ─────────────────────────────────────────────
-# 3. BUILD TIMELINE (JSON)
-# ─────────────────────────────────────────────
+# Build timeline JSON.
 
 def build_timeline(matches, max_shot_duration: float = 6.0,
                    crossfade: float = 0.5, edge_fade: float = 0.5) -> dict:
@@ -398,9 +390,7 @@ def build_timeline(matches, max_shot_duration: float = 6.0,
     return timeline
 
 
-# ─────────────────────────────────────────────
-# 4. RENDER (ffmpeg)
-# ─────────────────────────────────────────────
+# Render with ffmpeg.
 
 def _probe_duration(path: str) -> float:
     """Exact duration of a video file via ffprobe."""
@@ -492,10 +482,6 @@ def render_video(timeline, clips_dir, output_path="output.mp4", resolution="1280
     return output_path
 
 
-# ─────────────────────────────────────────────
-# MAIN
-# ─────────────────────────────────────────────
-
 def main():
     parser = argparse.ArgumentParser(description="Narrative → Video pipeline")
     parser.add_argument("--story", "-s", required=True, help="The narrative text")
@@ -521,22 +507,22 @@ def main():
     else:
         device = "cpu"
 
-    # ── Step 1: Decompose narrative ──
-    print(f"\n📖 Narrative: \"{args.story}\"")
+    # Step 1: Decompose narrative
+    print(f"\nNarrative: \"{args.story}\"")
 
     if args.beats_file:
-        print(f"\n🧠 Step 1: Loading beats from {args.beats_file}...\n")
+        print(f"\nStep 1: Loading beats from {args.beats_file}...\n")
         with open(args.beats_file) as f:
             beats = json.load(f)
     else:
-        print(f"\n🧠 Step 1: Breaking into {args.beats} beats (LLM via OpenRouter)...\n")
+        print(f"\nStep 1: Breaking into {args.beats} beats (LLM via OpenRouter)...\n")
         beats = decompose_narrative(args.story, num_beats=args.beats)
 
     for beat in beats:
         print(f"   Beat {beat['beat_id']}: {beat['description']}")
 
-    # ── Step 2: Match beats to clips ──
-    print(f"\n🔍 Step 2: Matching beats to clips (CLIP)...\n")
+    # Step 2: Match beats to clips
+    print(f"\nStep 2: Matching beats to clips (CLIP)...\n")
     print(f"   Loading CLIP model...")
     model, processor = load_clip_model(device)
 
@@ -551,8 +537,8 @@ def main():
               f"cont={bd['continuity']} dur_div={bd['duration_diversity']} aspect={bd['aspect_consistency']} "
               f"time={bd['time_of_day']} (hint: {bd['beat_time_hint']})")
 
-    # ── Step 3: Build timeline ──
-    print(f"\n🎬 Step 3: Building timeline...\n")
+    # Step 3: Build timeline
+    print(f"\nStep 3: Building timeline...\n")
 
     timeline = build_timeline(matches, max_shot_duration=args.max_shot, crossfade=args.crossfade)
 
@@ -563,15 +549,13 @@ def main():
     print(f"   Timeline saved: {timeline_path}")
     print(f"   Total duration: {timeline['total_duration']}s ({timeline['total_shots']} shots)")
 
-    # ── Step 4: Render ──
-    print(f"\n🎥 Step 4: Rendering with ffmpeg...\n")
+    # Step 4: Render
+    print(f"\nStep 4: Rendering with ffmpeg...\n")
 
     output = render_video(timeline, args.clips_dir, args.output)
 
-    print(f"   ✅ Video rendered: {output}")
-    print(f"\n{'='*60}")
-    print(f"  DONE! Open {output} to watch your narrative video.")
-    print(f"{'='*60}")
+    print(f"   Video rendered: {output}")
+    print(f"\n  Open {output} to watch your narrative video.")
     print(f"\n  Pipeline: story → {len(beats)} beats → {len(matches)} clips → timeline → mp4")
     print(f"  Edit timeline.json to change clips/timing, then re-render.")
 

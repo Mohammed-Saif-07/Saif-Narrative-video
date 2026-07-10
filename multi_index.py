@@ -1,6 +1,6 @@
 """
-Narrative Video Synthesis — Multi-Index Retrieval
-==================================================
+Narrative Video Synthesis multi-index retrieval.
+
 Builds multiple search indexes over the clip pool and compares them:
 
 1. CLIP visual index   — image embeddings from extract_embeddings.py
@@ -10,7 +10,7 @@ Builds multiple search indexes over the clip pool and compares them:
 Usage:
     export OPENROUTER_API_KEY="sk-or-v1-YOUR_KEY"
 
-    # Generate captions for all clips (OpenRouter vision API) → captions.json
+    # Generate captions for all clips (OpenRouter vision API) to captions.json
     python multi_index.py caption
 
     # Compare all 3 retrieval methods side by side for a query
@@ -63,9 +63,7 @@ STOPWORDS = {
 }
 
 
-# ─────────────────────────────────────────────
-# CAPTION GENERATION (OpenRouter vision API)
-# ─────────────────────────────────────────────
+# Caption generation via OpenRouter vision API.
 
 def extract_sample_frames(video_path: str, num_frames: int = 3) -> list[Image.Image]:
     """Extract evenly spaced frames (start/middle/end) as PIL Images.
@@ -165,7 +163,7 @@ def caption_one_clip(api_key: str, clips_dir: str, clip: dict) -> dict:
             }
         except Exception as e:
             last_err = e
-    print(f"  ⚠️  Failed: {clip['filename']} ({last_err})")
+    print(f"  Warning: failed: {clip['filename']} ({last_err})")
     return None
 
 
@@ -183,7 +181,7 @@ def run_caption(args):
         step = max(1, len(clips) // args.limit)
         clips = clips[::step][: args.limit]
 
-    print(f"\n📝 Captioning {len(clips)} clips via OpenRouter ({VISION_MODEL})\n")
+    print(f"\nCaptioning {len(clips)} clips via OpenRouter ({VISION_MODEL})\n")
 
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as pool:
@@ -196,7 +194,7 @@ def run_caption(args):
             if entry is None:
                 continue
             results.append(entry)
-            print(f"  ✓ [{len(results)}/{len(clips)}] {entry['filename']}")
+            print(f"  [{len(results)}/{len(clips)}] {entry['filename']}")
             print(f"      \"{entry['caption']}\"")
 
     results.sort(key=lambda e: e["shot_id"])
@@ -217,16 +215,12 @@ def run_caption(args):
             "clips": results,
         }, f, indent=2)
 
-    print(f"\n{'='*60}")
-    print(f"  Captioned {len(results)}/{len(clips)} clips")
+    print(f"\n  Captioned {len(results)}/{len(clips)} clips")
     print(f"  Saved: {args.output}")
-    print(f"{'='*60}")
-    print(f"\n✅ Done! Try: python multi_index.py search -q \"busy city street at night\"")
+    print(f"\nTry: python multi_index.py search -q \"busy city street at night\"")
 
 
-# ─────────────────────────────────────────────
-# CLIP MODEL (shared by visual + caption search)
-# ─────────────────────────────────────────────
+# CLIP model shared by visual and caption search.
 
 def load_clip():
     import torch
@@ -263,9 +257,7 @@ def get_text_embedding(model, processor, text: str, device: str) -> np.ndarray:
     return emb.cpu().numpy()[0]
 
 
-# ─────────────────────────────────────────────
-# THE THREE RETRIEVAL METHODS
-# ─────────────────────────────────────────────
+# Retrieval methods.
 
 def tokenize(text: str) -> list[str]:
     return [t for t in re.findall(r"[a-z]+", text.lower()) if t not in STOPWORDS]
@@ -373,16 +365,15 @@ def run_all_methods(query: str, args, model, processor, device):
 
 def run_search(args):
     """Compare all 3 retrieval methods side by side for one query."""
-    print(f"\n🔍 Query: \"{args.query}\"\n")
+    print(f"\nQuery: \"{args.query}\"\n")
     print("  Loading CLIP model...")
     model, processor, device = load_clip()
 
     results, caption_by_file = run_all_methods(args.query, args, model, processor, device)
 
     for method, scored in results.items():
-        print(f"\n  ── {method} ── top {args.top}")
+        print(f"\n  {method} top {args.top}")
         print(f"  {'Rank':<6}{'Score':<10}{'Clip'}")
-        print(f"  {'─'*6}{'─'*10}{'─'*44}")
         for rank, (filename, score) in enumerate(scored[: args.top], 1):
             print(f"  {rank:<6}{score:<10.4f}{filename}")
             print(f"  {'':<16}\"{caption_by_file.get(filename, '?')[:70]}\"")
@@ -390,18 +381,16 @@ def run_search(args):
     # Agreement between methods (overlap of top-N sets)
     names = list(results)
     tops = {m: {f for f, _ in results[m][: args.top]} for m in names}
-    print(f"\n  ── Method agreement (top-{args.top} overlap) ──")
+    print(f"\n  Method agreement (top-{args.top} overlap)")
     for i in range(len(names)):
         for j in range(i + 1, len(names)):
             inter = tops[names[i]] & tops[names[j]]
             print(f"  {names[i]} ∩ {names[j]}: {len(inter)}/{args.top} {sorted(inter) if inter else ''}")
 
-    print(f"\n✅ Done!")
+    print("\nSearch complete.")
 
 
-# ─────────────────────────────────────────────
-# EVALUATION
-# ─────────────────────────────────────────────
+# Evaluation.
 
 def run_eval(args):
     """Compare retrieval methods across benchmark queries with relevance labels."""
@@ -409,7 +398,7 @@ def run_eval(args):
         benchmark = json.load(f)
     eval_queries = benchmark["queries"] if isinstance(benchmark, dict) else benchmark
 
-    print(f"\n📊 Evaluating 3 retrieval methods on {len(eval_queries)} benchmark queries\n")
+    print(f"\nEvaluating 3 retrieval methods on {len(eval_queries)} benchmark queries\n")
     print(f"  Benchmark: {args.benchmark}")
     print("  Loading CLIP model...")
     model, processor, device = load_clip()
@@ -460,9 +449,7 @@ def run_eval(args):
             )
         per_query.append(row)
 
-    print(f"\n{'='*60}")
-    print(f"  OVERALL METRICS")
-    print(f"{'='*60}")
+    print("\n  Overall metrics")
     for method, values in metrics.items():
         print(
             f"  {method:<8} "
@@ -471,9 +458,7 @@ def run_eval(args):
             f"MRR={np.mean(values['mrr']):.3f}"
         )
 
-    print(f"\n{'='*60}")
-    print(f"  BY DIFFICULTY")
-    print(f"{'='*60}")
+    print("\n  By difficulty")
     for difficulty in sorted(by_type):
         print(f"  {difficulty}")
         for method, values in by_type[difficulty].items():
@@ -484,9 +469,7 @@ def run_eval(args):
                 f"MRR={np.mean(values['mrr']):.3f}"
             )
 
-    print(f"\n{'='*60}")
-    print(f"  BY QUERY TYPE")
-    print(f"{'='*60}")
+    print("\n  By query type")
     for qtype in sorted(by_qtype):
         print(f"  {qtype} (n={len(next(iter(by_qtype[qtype].values()))['mrr'])})")
         for method, values in by_qtype[qtype].items():
@@ -501,12 +484,8 @@ def run_eval(args):
         with open(args.details, "w") as f:
             json.dump(per_query, f, indent=2)
         print(f"\n  Wrote per-query details: {args.details}")
-    print(f"\n✅ Done!")
+    print("\nEvaluation complete.")
 
-
-# ─────────────────────────────────────────────
-# MAIN
-# ─────────────────────────────────────────────
 
 def main():
     parser = argparse.ArgumentParser(description="Multi-index retrieval over the clip pool")
