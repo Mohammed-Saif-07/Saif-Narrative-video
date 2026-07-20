@@ -89,7 +89,12 @@ def split_video_into_shots(video_path: str, scene_list, output_dir: str):
             shot_path
         ]
         
-        subprocess.run(cmd, capture_output=True)
+        result = subprocess.run(cmd, capture_output=True)
+        if result.returncode != 0:
+            raise RuntimeError(
+                f"ffmpeg failed on {video_path} ({start_sec:.3f}-{end_sec:.3f}s):\n"
+                f"{result.stderr.decode()[-800:]}"
+            )
         
         # Build metadata for this shot
         shot_meta = {

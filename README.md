@@ -22,7 +22,7 @@ The scripts are separate command-line tools connected by JSON and video files:
 Python dependencies used by the tracked scripts:
 
 ```bash
-pip install opencv-python numpy requests pillow torch transformers scenedetect
+pip install -r requirements.txt
 ```
 
 External command-line tools used by the code:
@@ -127,6 +127,7 @@ OPENROUTER_API_KEY=... python3 narrate.py \
   --embeddings embeddings.json \
   --captions captions_v2.json \
   --output output.mp4 \
+  --timeline timeline.json \
   --beats 4 \
   --max_shot 6.0 \
   --crossfade 0.5
@@ -209,6 +210,7 @@ python3 shot_detection.py \
 - `--max_shot`
 - `--beats_file`
 - `--crossfade`
+- `--timeline`
 - `--captions`
 
 `compare_search.py`:
@@ -246,6 +248,8 @@ python3 shot_detection.py \
 - `results_summary.md`: retrieval evaluation summary.
 - `eval_results.txt`, `eval_results_v2.txt`, `eval_results_final.txt`: saved evaluation console outputs.
 - `eval_details.json`, `eval_details_v2.json`: saved per-query evaluation details.
+- `requirements.txt`: direct third-party Python packages imported by the tracked scripts.
+- `.env.example`: empty environment variable template for `OPENROUTER_API_KEY` and `PEXELS_API_KEY`.
 - `work/`: generated intermediate frames, contact sheets, timelines, logs, and comparison outputs.
 
 ## Data Flow
@@ -295,7 +299,7 @@ python3 shot_detection.py \
 - `OPENROUTER_API_KEY`, unless `--beats_file` is provided
 
 `narrate.py` writes:
-- `timeline.json`
+- `timeline.json` or the path passed to `--timeline`
 - the MP4 path passed to `--output`
 
 `compare_search.py` consumes:
@@ -313,13 +317,8 @@ python3 shot_detection.py \
 
 ## Known Limitations
 
-- There is no shared configuration file or requirements file; dependencies are inferred from imports.
 - `download_clips.py` checks `PEXELS_API_KEY` at import time, so even `--help` requires a value unless the environment variable is set.
-- `shot_detection.py` runs ffmpeg with `capture_output=True` but does not check the return code for each extracted shot.
-- `narrate.py` always writes the timeline to `timeline.json`; there is no argument for the timeline output path.
-- `narrate.py` removes temporary files only after a successful render. If ffmpeg fails during rendering, temporary `/tmp/shot_*.mp4` files can remain.
 - `narrate.py` uses OpenRouter with temperature `0.7` for beat decomposition, so generated beats can vary unless `--beats_file` is used.
 - `multi_index.py caption` retries caption generation once per clip, but failed clips are skipped rather than stopping the run.
-- `multi_index.py` contains a `sys` import that is not used.
 - `narrate.py` computes a soft time-of-day score only when the beat text matches the hardcoded regex hints in `TIME_HINTS`.
 - The renderer drops audio by passing `-an` when it creates normalized temporary clips.

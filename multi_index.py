@@ -27,7 +27,6 @@ import json
 import math
 import os
 import re
-import sys
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 

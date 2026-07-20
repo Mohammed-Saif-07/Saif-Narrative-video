@@ -10,7 +10,7 @@ Usage:
     python narrate.py --story "A quiet city wakes up and gets busy" --clips_dir clips
 
 Requirements:
-    pip install requests torch torchvision transformers pillow
+    pip install -r requirements.txt
     ffmpeg must be installed (brew install ffmpeg)
 """
 
@@ -412,74 +412,78 @@ def render_video(timeline, clips_dir, output_path="output.mp4", resolution="1280
     crossfade = timeline.get("crossfade", 0.5)
     edge_fade = timeline.get("edge_fade", 0.5)
 
-    # Step 1: Create trimmed + scaled clips (uniform size/fps so xfade works)
     temp_files = []
-    for i, shot in enumerate(timeline["shots"]):
-        temp_path = f"/tmp/shot_{i:04d}.mp4"
-        clip_path = os.path.join(clips_dir, shot["clip"])
+    try:
+        # Step 1: Create trimmed + scaled clips (uniform size/fps so xfade works)
+        for i, shot in enumerate(timeline["shots"]):
+            temp_path = f"/tmp/shot_{i:04d}.mp4"
+            clip_path = os.path.join(clips_dir, shot["clip"])
 
-        cmd = [
-            "ffmpeg", "-y",
-            "-i", clip_path,
-            "-ss", str(shot["in"]),
-            "-t", str(shot["out"] - shot["in"]),
-            "-vf", f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
-            "-c:v", "libx264", "-preset", "fast",
-            "-an",  # no audio for now
-            temp_path,
+            cmd = [
+                "ffmpeg", "-y",
+                "-i", clip_path,
+                "-ss", str(shot["in"]),
+                "-t", str(shot["out"] - shot["in"]),
+                "-vf", f"scale={width}:{height}:force_original_aspect_ratio=decrease,pad={width}:{height}:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p",
+                "-c:v", "libx264", "-preset", "fast",
+                "-an",  # no audio for now
+                temp_path,
+            ]
+            result = subprocess.run(cmd, capture_output=True)
+            if result.returncode != 0:
+                raise RuntimeError(f"ffmpeg failed on {clip_path}:\n{result.stderr.decode()[-800:]}")
+            temp_files.append(temp_path)
+
+        # Step 2: Chain shots with xfade. Each xfade consumes `crossfade` seconds
+        # of overlap, so offsets are cumulative durations minus the overlaps.
+        durations = [_probe_duration(t) for t in temp_files]
+
+        if len(temp_files) == 1:
+            filter_parts = []
+            last_label = "0:v"
+            total = durations[0]
+        else:
+            filter_parts = []
+            last_label = "0:v"
+            elapsed = durations[0]
+            for i in range(1, len(temp_files)):
+                offset = max(elapsed - crossfade, 0)
+                out_label = f"x{i}"
+                filter_parts.append(
+                    f"[{last_label}][{i}:v]xfade=transition=fade:duration={crossfade}:offset={offset:.3f}[{out_label}]"
+                )
+                last_label = out_label
+                elapsed = offset + durations[i]
+            total = elapsed
+
+        # Step 3: Fade in from black and out to black at the edges
+        fade_out_start = max(total - edge_fade, 0)
+        filter_parts.append(
+            f"[{last_label}]fade=t=in:st=0:d={edge_fade},"
+            f"fade=t=out:st={fade_out_start:.3f}:d={edge_fade}[vout]"
+        )
+
+        cmd = ["ffmpeg", "-y"]
+        for temp in temp_files:
+            cmd += ["-i", temp]
+        cmd += [
+            "-filter_complex", ";".join(filter_parts),
+            "-map", "[vout]",
+            "-c:v", "libx264", "-preset", "fast", "-pix_fmt", "yuv420p",
+            output_path,
         ]
         result = subprocess.run(cmd, capture_output=True)
         if result.returncode != 0:
-            raise RuntimeError(f"ffmpeg failed on {clip_path}:\n{result.stderr.decode()[-800:]}")
-        temp_files.append(temp_path)
+            raise RuntimeError(f"ffmpeg render failed:\n{result.stderr.decode()[-800:]}")
 
-    # Step 2: Chain shots with xfade. Each xfade consumes `crossfade` seconds
-    # of overlap, so offsets are cumulative durations minus the overlaps.
-    durations = [_probe_duration(t) for t in temp_files]
-
-    if len(temp_files) == 1:
-        filter_parts = []
-        last_label = "0:v"
-        total = durations[0]
-    else:
-        filter_parts = []
-        last_label = "0:v"
-        elapsed = durations[0]
-        for i in range(1, len(temp_files)):
-            offset = max(elapsed - crossfade, 0)
-            out_label = f"x{i}"
-            filter_parts.append(
-                f"[{last_label}][{i}:v]xfade=transition=fade:duration={crossfade}:offset={offset:.3f}[{out_label}]"
-            )
-            last_label = out_label
-            elapsed = offset + durations[i]
-        total = elapsed
-
-    # Step 3: Fade in from black and out to black at the edges
-    fade_out_start = max(total - edge_fade, 0)
-    filter_parts.append(
-        f"[{last_label}]fade=t=in:st=0:d={edge_fade},"
-        f"fade=t=out:st={fade_out_start:.3f}:d={edge_fade}[vout]"
-    )
-
-    cmd = ["ffmpeg", "-y"]
-    for temp in temp_files:
-        cmd += ["-i", temp]
-    cmd += [
-        "-filter_complex", ";".join(filter_parts),
-        "-map", "[vout]",
-        "-c:v", "libx264", "-preset", "fast", "-pix_fmt", "yuv420p",
-        output_path,
-    ]
-    result = subprocess.run(cmd, capture_output=True)
-    if result.returncode != 0:
-        raise RuntimeError(f"ffmpeg render failed:\n{result.stderr.decode()[-800:]}")
-
-    # Cleanup
-    for temp in temp_files:
-        os.remove(temp)
-
-    return output_path
+        return output_path
+    finally:
+        for temp in temp_files:
+            if os.path.exists(temp):
+                try:
+                    os.remove(temp)
+                except OSError:
+                    pass
 
 
 def main():
@@ -494,6 +498,7 @@ def main():
                         help="Skip the LLM and load beats from a JSON file "
                              "([{beat_id, description}, ...]) — for reproducible comparisons")
     parser.add_argument("--crossfade", type=float, default=0.5, help="Crossfade duration between shots (s)")
+    parser.add_argument("--timeline", default="timeline.json", help="Timeline JSON output path")
     parser.add_argument("--captions", default="captions_v2.json",
                         help="Captions file for hybrid text matching (set to '' for visual-only)")
 
@@ -543,7 +548,7 @@ def main():
     timeline = build_timeline(matches, max_shot_duration=args.max_shot, crossfade=args.crossfade)
 
     # Save timeline JSON
-    timeline_path = "timeline.json"
+    timeline_path = args.timeline
     with open(timeline_path, "w") as f:
         json.dump(timeline, f, indent=2)
     print(f"   Timeline saved: {timeline_path}")
