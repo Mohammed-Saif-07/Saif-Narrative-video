@@ -1,0 +1,36 @@
+{
+  "timeline": "work/final_timeline.json",
+  "video": "final_demo.mp4",
+  "embeddings": "embeddings.json",
+  "captions": "captions_v2.json",
+  "shot_count": 4,
+  "clips": [
+    "16238950_3840_2160_60fps.mp4",
+    "049_pexels_34705683.mp4",
+    "022_pexels_36385439.mp4",
+    "013_pexels_36147283.mp4"
+  ],
+  "timeline_duration": 22.5,
+  "video_duration": 22.5,
+  "narration_duration": 22.5,
+  "narrative_source": "argument",
+  "caption_records_loaded": 222,
+  "metrics": {
+    "temporal_coherence": 0.6529927055040995,
+    "narrative_to_video_alignment": 0.28414973616600037,
+    "duration_alignment": 1.0,
+    "diversity": 0.17780973513921106,
+    "composite_score": 0.5340550442536671
+  },
+  "weights": {
+    "narrative_to_video_alignment": 0.3,
+    "temporal_coherence": 0.25,
+    "duration_alignment": 0.25,
+    "diversity": 0.2
+  },
+  "limitations": [
+    "Duration alignment uses timeline duration as the narration duration when no narration duration is supplied.",
+    "The metric uses stored whole-clip embeddings, not embeddings of the exact trimmed ranges.",
+    "Cosine scores depend on the CLIP embedding space and should be compared within the same corpus and model."
+  ]
+}

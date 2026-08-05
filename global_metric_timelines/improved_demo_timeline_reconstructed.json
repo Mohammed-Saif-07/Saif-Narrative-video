@@ -1,0 +1,62 @@
+{
+  "total_duration": 22.5,
+  "total_shots": 4,
+  "crossfade": 0.5,
+  "edge_fade": 0.5,
+  "reconstructed": true,
+  "reconstruction_note": "Reconstructed from CHANGELOG.md section 5 and visual check of improved_demo.mp4; original improved timeline JSON is not present.",
+  "shots": [
+    {
+      "clip": "16247024_3840_2160_60fps.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 0.0,
+      "timeline_out": 6.0,
+      "transition": "fade_in",
+      "transition_duration": 0.5,
+      "beat_id": 1,
+      "beat_description": "sunrise over a calm ocean with gentle waves lapping at the shore",
+      "match_score": null,
+      "score_breakdown": null
+    },
+    {
+      "clip": "019_pexels_5220216.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 5.5,
+      "timeline_out": 11.5,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 2,
+      "beat_description": "quiet streets lined with quaint houses and the first light of day illuminating the facades",
+      "match_score": null,
+      "score_breakdown": null
+    },
+    {
+      "clip": "024_pexels_36147943.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 11.0,
+      "timeline_out": 17.0,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 3,
+      "beat_description": "vendors setting up colorful stalls in a bustling market square with fresh produce and handmade goods",
+      "match_score": null,
+      "score_breakdown": null
+    },
+    {
+      "clip": "020_pexels_36147287.mp4",
+      "in": 0.0,
+      "out": 6.0,
+      "timeline_in": 16.5,
+      "timeline_out": 22.5,
+      "transition": "crossfade",
+      "transition_duration": 0.5,
+      "beat_id": 4,
+      "beat_description": "a lively market scene filled with people chatting, shopping, and laughing amidst vibrant decorations",
+      "match_score": null,
+      "score_breakdown": null
+    }
+  ]
+}
